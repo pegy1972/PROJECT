@@ -51,3 +51,4 @@ if username in users and users[username] == password:
         print("Invalid selection, exiting.")
 else:
     print("Unregistered user, terminating the program..")
+    print("-" * 40)
